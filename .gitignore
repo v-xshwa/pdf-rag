@@ -1,0 +1,9 @@
+echo # venv > .gitignore
+echo venv/ >> .gitignore
+echo # cached indexes >> .gitignore
+echo .index_*/ >> .gitignore
+echo # python cache >> .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo # env files (just in case) >> .gitignore
+echo .env >> .gitignore
